@@ -1,0 +1,12 @@
+[
+ {"id":"v1","text":"Figure one. An instrument for weighing evidence.","voice":"af_heart","speed":0.92},
+ {"id":"v2","text":"Items arrive from the weekly search, or the review inbox.","voice":"af_heart","speed":0.95},
+ {"id":"v3","text":"Each is checked against a primary record, or a wire report.","voice":"af_heart","speed":0.95},
+ {"id":"v4","text":"Then graded. Documented, three. Reported, two. Inference, one.","voice":"af_heart","speed":0.92},
+ {"id":"v5","text":"A denial, from anyone with a stake, weighs nothing.","voice":"af_heart","speed":0.92},
+ {"id":"v6","text":"Then it waits.","voice":"af_heart","speed":0.88},
+ {"id":"v7","text":"A person decides.","voice":"af_heart","speed":0.88},
+ {"id":"v8","text":"Only accepted items move the scale.","voice":"af_heart","speed":0.92},
+ {"id":"v9","text":"It measures what has been found. Not guilt.","voice":"af_heart","speed":0.92},
+ {"id":"v10","text":"It never says case closed. Updated weekly.","voice":"af_heart","speed":0.92}
+]
