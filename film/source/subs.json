@@ -1,0 +1,72 @@
+[
+ {
+  "id": "v1",
+  "n": 1,
+  "t0": 1.2,
+  "t1": 5.2299999999999995,
+  "text": "Fig. 1: an instrument for weighing evidence."
+ },
+ {
+  "id": "v2",
+  "n": 2,
+  "t0": 5.6,
+  "t1": 10.141,
+  "text": "Items arrive from the weekly search, or the review inbox."
+ },
+ {
+  "id": "v3",
+  "n": 3,
+  "t0": 10.6,
+  "t1": 15.337,
+  "text": "Each is checked against a primary record, or a wire report."
+ },
+ {
+  "id": "v4",
+  "n": 4,
+  "t0": 15.85,
+  "t1": 21.099999999999998,
+  "text": "Then graded. Documented: 3. Reported: 2. Inference: 1."
+ },
+ {
+  "id": "v5",
+  "n": 5,
+  "t0": 21.2,
+  "t1": 25.132,
+  "text": "A denial, from anyone with a stake, weighs nothing."
+ },
+ {
+  "id": "v6",
+  "n": 6,
+  "t0": 25.6,
+  "t1": 27.2,
+  "text": "Then it waits."
+ },
+ {
+  "id": "v7",
+  "n": 7,
+  "t0": 27.3,
+  "t1": 29.6,
+  "text": "A person decides."
+ },
+ {
+  "id": "v8",
+  "n": 8,
+  "t0": 31.8,
+  "t1": 35.038000000000004,
+  "text": "Only accepted items move the scale."
+ },
+ {
+  "id": "v9",
+  "n": 9,
+  "t0": 37.9,
+  "t1": 41.1,
+  "text": "It measures what has been found. Not guilt."
+ },
+ {
+  "id": "v10",
+  "n": 10,
+  "t0": 41.2,
+  "t1": 44.95,
+  "text": "It never says case closed. Updated weekly."
+ }
+]

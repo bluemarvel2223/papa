@@ -1,0 +1,39 @@
+1
+00:00:01,200 --> 00:00:05,230
+Fig. 1: an instrument for weighing evidence.
+
+2
+00:00:05,600 --> 00:00:10,141
+Items arrive from the weekly search, or the review inbox.
+
+3
+00:00:10,600 --> 00:00:15,337
+Each is checked against a primary record, or a wire report.
+
+4
+00:00:15,850 --> 00:00:21,100
+Then graded. Documented: 3. Reported: 2. Inference: 1.
+
+5
+00:00:21,200 --> 00:00:25,132
+A denial, from anyone with a stake, weighs nothing.
+
+6
+00:00:25,600 --> 00:00:27,200
+Then it waits.
+
+7
+00:00:27,300 --> 00:00:29,600
+A person decides.
+
+8
+00:00:31,800 --> 00:00:35,038
+Only accepted items move the scale.
+
+9
+00:00:37,900 --> 00:00:41,100
+It measures what has been found. Not guilt.
+
+10
+00:00:41,200 --> 00:00:44,950
+It never says case closed. Updated weekly.

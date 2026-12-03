@@ -1,0 +1,22 @@
+TDS Corruption Tracker · Fig. 1 · How an Item Travels — credits
+
+Fonts (SIL Open Font License 1.1), in fonts/
+- Architects Daughter — Kimberly Geswein — https://github.com/google/fonts/tree/main/ofl/architectsdaughter
+- B612 Regular and Bold — PolarSys / Airbus — https://github.com/google/fonts/tree/main/ofl/b612
+
+Voice
+- Kokoro-82M (Apache-2.0), voice af_heart, via kokoro-onnx (Lemo-Opuscar core/tts)
+
+Music (original composition, music/score.py, rendered with the Lemo-Opuscar sampler)
+- Harpsichord: Versilian Community Sample Library, VCSL (CC0 1.0) — https://github.com/sgossner/VCSL
+- Bassoon, bassoon staccato, violins and cellos (sustain, spiccato, pizzicato): VS Chamber Orchestra: Community Edition, VSCO 2 CE (CC0 1.0) — https://github.com/sgossner/VSCO-2-CE
+
+Sound effects
+- All synthesized in code (mix.py, Lemo-Opuscar core/audio/sfx.py). No recorded samples.
+
+Code
+- draw.js and paper.js are copied from the Lemo-Opuscar blueprint demo, and the paper and pen foley
+  functions in mix.py are adapted from it (MIT License, see LICENSE).
+- Everything else (the machine, the film, the score, the sheet) is original to this project.
+
+The film describes how the tracker's method works. It names no person and presents no findings.
